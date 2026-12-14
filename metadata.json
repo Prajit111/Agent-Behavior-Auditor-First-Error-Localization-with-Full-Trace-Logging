@@ -1,0 +1,6 @@
+{
+  "name": "TraceGuard Agent Auditor",
+  "description": "Order-support agent behavior auditor with structured JSONL trace recording, first-error localization, and deterministic pytest assertions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
